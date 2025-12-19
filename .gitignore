@@ -1,0 +1,255 @@
+# ===================================
+# Monorepo Root .gitignore
+# ===================================
+
+# Operating System Files
+# ===================================
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# IDE & Editor Files
+# ===================================
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# JetBrains (WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+.*.sw[a-z]
+*.un~
+Session.vim
+
+# Emacs
+*~
+\#*\#
+.\#*
+.projectile
+
+# Environment & Config
+# ===================================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+*.local
+
+# Secrets & Private Keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.cert
+*.crt
+secrets/
+private/
+
+# Node.js & JavaScript/TypeScript
+# ===================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+.output/
+*.tsbuildinfo
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Package manager locks (optional - uncomment if not tracking)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Turbo
+.turbo/
+
+# Lerna
+.lerna/
+
+# Rush
+common/temp/
+
+# Python
+# ===================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+.eggs/
+*.egg
+
+# Rust
+# ===================================
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# Go
+# ===================================
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace file
+go.work
+
+# Solidity & Smart Contracts (Foundry/Hardhat)
+# ===================================
+# Foundry
+cache/
+out/
+broadcast/
+forge-cache/
+
+# Hardhat
+artifacts/
+cache/
+typechain/
+typechain-types/
+
+# Coverage
+coverage/
+coverage.json
+lcov.info
+
+# Truffle
+.build/
+
+# Other contract tools
+crytic-export/
+flat.sol
+flat*.sol
+
+# Docker
+# ===================================
+*.log
+docker-compose.override.yml
+
+# Testing & Debugging
+# ===================================
+.pytest_cache/
+.hypothesis/
+*.log
+logs/
+*.log.*
+test-results/
+junit.xml
+
+# Temporary Files
+# ===================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+.cache/
+
+# Build Tools & Package Managers
+# ===================================
+# Yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+
+# pnpm
+.pnpm-store/
+.pnpm-debug.log
+
+# Documentation
+# ===================================
+# Uncomment if you generate docs
+# docs/_build/
+# site/
+
+# Miscellaneous
+# ===================================
+*.bak
+*.backup
+*.orig
+*.rej
+*.diff
+*.patch
+.eslintcache
+.stylelintcache
+
+# Monorepo Specific
+# ===================================
+# Add any monorepo-specific patterns here
